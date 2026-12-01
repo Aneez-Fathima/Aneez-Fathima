@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24151D,40:713B50,100:C08098&height=220&section=header&text=ANEEZ%20FATHIMA&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Aspiring%20Java%20Full%20Stack%20Developer&descAlignY=55&descSize=17&animation=fadeIn" width="100%"/>
 
-<h2>Hey there! I'm Aneez Fathima 👋</h2>
+<h2>Hey there! I'm Aneez Fathima </h2>
 
 <h3>Computer Science Engineering Student | Aspiring Developer</h3>
 

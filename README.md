@@ -1,170 +1,154 @@
- # ANEEZ FATHIMA A
+<div align="center">
 
-### Aspiring Software Developer | Computer Science & Engineering
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24151D,40:713B50,100:C08098&height=220&section=header&text=ANEEZ%20FATHIMA&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Aspiring%20Java%20Full%20Stack%20Developer&descAlignY=55&descSize=17&animation=fadeIn" width="100%"/>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=22&pause=1000&color=9B72CF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Building+ideas+into+digital+solutions;Learning+%7C+Developing+%7C+Growing](https://readme-typing-svg.demolab.com?font=Georgia\&weight=600\&size=22\&pause=1000\&color=9B72CF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+profile!;Building+ideas+into+digital+solutions;Learning+%7C+Developing+%7C+Growing)" alt="Typing introduction" /> \</p>
+<h2>Hey there! I'm Aneez Fathima 👋</h2>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Software%20Development-Aspiring-9575CD?style=for-the-badge](https://img.shields.io/badge/Software%20Development-Aspiring-9575CD?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/B.Tech-CSE-BA9BE8?style=for-the-badge](https://img.shields.io/badge/B.Tech-CSE-BA9BE8?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Open%20To-Internships-8064A2?style=for-the-badge](https://img.shields.io/badge/Open%20To-Internships-8064A2?style=for-the-badge)" /> \</p>
+<h3>Computer Science Engineering Student | Aspiring Developer</h3>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=DFA5B8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile;Passionate+About+Software+Development;Exploring+Java+%26+Spring+Boot;Building+Ideas+Into+Applications" />
 
-## ✨ ABOUT ME
+<br><br>
 
-I am a Computer Science and Engineering student with a strong interest in creating meaningful software solutions and exploring emerging technologies.
+<img src="https://img.shields.io/github/followers/Aneez-Fathima?label=Followers&style=for-the-badge&color=B76E85"/>
+<img src="https://komarev.com/ghpvc/?username=Aneez-Fathima&label=Profile%20Views&color=B76E85&style=for-the-badge"/>
 
-My journey in technology is driven by curiosity, continuous learning, and the desire to turn concepts into functional applications. I enjoy working on projects that connect programming, databases, and real-world problem-solving.
+<br><br>
 
-- 🎓 **Education:** B.Tech Computer Science Engineering (2023–2027)
-- 🏛️ **Institution:** Achariya College of Engineering and Technology
-- 📊 **CGPA:** 7.02 / 10
-- 💡 **Interests:** Software Engineering, Full Stack Development, AI & Data Analytics
-- 🌱 **Currently Exploring:** Java, Python, Spring Boot and Web Development
-- 🎯 **Career Goal:** To grow into a skilled software developer and contribute to impactful technology solutions.
+<a href="https://github.com/Aneez-Fathima?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-8F526A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
----
-
-## 💻 TECHNICAL ARSENAL
-
-PROGRAMMING:
-Java
-Python
-
-WEB DEVELOPMENT:
-HTML5
-CSS3
-JavaScript
-
-TOOLS:
-Git
-GitHub
-VS Code
-Power BI
-
-## 🚀 FEATURED PROJECTS
-
-### 01 | ScanSpeak – Digital Suggestion Box
-
-\<sub>WEB DEVELOPMENT · DATABASE MANAGEMENT · DATA VISUALIZATION\</sub>
-
-A digital feedback management platform designed to transform the traditional suggestion process into a structured and accessible online experience.
-
-**The Problem**
-
-Traditional suggestion systems often rely on physical forms and manual collection, making feedback management and review time-consuming.
-
-**The Solution**
-
-ScanSpeak provides a web-based platform where users can submit suggestions and feedback digitally, while administrators can efficiently review and manage submissions.
-
-**Key Implementations**
-
-- Developed a web-based interface for collecting digital suggestions and feedback.
-- Integrated Java Database Connectivity (JDBC) with MySQL for storing and retrieving submitted information.
-- Designed an administrative interface to view, review, and manage user submissions.
-- Used Power BI dashboards to visualize feedback trends and present information in a more meaningful way.
-
-**Technology Stack:** HTML · CSS · JavaScript · Java · JDBC · MySQL · Power BI
-
-**Project Focus:** Digital transformation of feedback collection and data-driven feedback management.
+</div>
 
 ---
 
-### 02 | Lab Attendance Management System
+<h2 align="center">🌸 ABOUT ME</h2>
 
-\<sub>WEB DEVELOPMENT · DATABASE MANAGEMENT · PROCESS AUTOMATION\</sub>
+Hello! I'm Aneez Fathima, a final-year B.Tech Computer Science and Engineering student.
 
-A digital laboratory attendance management solution developed to improve the way student attendance is recorded and monitored in computer laboratories.
+I'm passionate about software development, programming and exploring new technologies. I enjoy learning new concepts and building applications that solve real-world problems.
 
-**The Problem**
-
-Manual attendance registers require repetitive paperwork and can make daily attendance tracking difficult to manage efficiently.
-
-**The Solution**
-
-The system provides a web-based approach that allows faculty to record and monitor laboratory attendance digitally using student roll numbers and an administrator-generated daily password.
-
-**Key Implementations**
-
-- Designed a digital attendance interface for faculty to record student attendance.
-- Implemented student identification through roll numbers.
-- Incorporated an administrator-generated daily password as part of the attendance process.
-- Stored attendance information in a database to maintain organized and accessible records.
-- Focused on reducing manual paperwork and improving attendance record management.
-
-**Technology Stack:** HTML · CSS · JavaScript · Database Management
-
-**Project Focus:** Simplifying laboratory attendance workflows through digital record management.
+- 🎓 B.Tech Computer Science Engineering (2023–2027)
+- 💻 Aspiring Java Full Stack Developer
+- 🌱 Learning Java, Spring Boot and SQL
+- 🚀 Interested in building real-world applications
+- 🧠 Improving problem-solving and programming skills
+- 🎯 Working towards becoming a professional Software Developer
+- 🤝 Open to internships and collaboration opportunities
 
 ---
 
-## 💼 INTERNSHIP EXPERIENCE
+<h2 align="center">💻 TECHNICAL SKILLS</h2>
 
-**Artificial Intelligence Intern**
-*Aaruudhara Innovation Solutions*
+<h3>Programming Languages</h3>
 
-- Explored Artificial Intelligence and Machine Learning fundamentals.
-- Studied practical AI applications and basic data-processing techniques.
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
 
-**Web Development Intern**
-*Cloud Logic Accelerate Innovation*
+<h3>Web Technologies</h3>
 
-- Created responsive web pages using HTML, CSS, and JavaScript.
-- Applied frontend development concepts through practical website development.
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
-**Python Programming Intern**
-*Nexgen Technology*
+<h3>Frameworks & Database</h3>
 
-- Practised Python programming through hands-on coding exercises.
-- Worked with core concepts, including functions and file handling.
+<p>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
----
+<h3>Tools</h3>
 
-## 📜 CERTIFICATIONS & CONTINUOUS LEARNING
-
-- Cisco Networking Academy – Introduction to Data Science & Digital Awareness
-- Kaashiv Infotech – Android App Development
-- IBM SkillsBuild – Introduction to Retrieval-Augmented Generation (RAG)
-- Microsoft – Introduction to AI Concepts
-- Microsoft – Security Copilot
-- TCS iON – Master Data Management for Beginners
-
----
-
-## 📈 GITHUB ANALYTICS
-
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Aneez-Fathima&show_icons=true&theme=catppuccin_latte&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Aneez-Fathima\&show_icons=true\&theme=catppuccin_latte\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Aneez-Fathima&layout=compact&theme=catppuccin_latte&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Aneez-Fathima\&layout=compact\&theme=catppuccin_latte\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=Aneez-Fathima&theme=catppuccin-latte&hide_border=true](https://streak-stats.demolab.com?user=Aneez-Fathima\&theme=catppuccin-latte\&hide_border=true)" />
-\</p>
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
 
 ---
 
-## 🤝 LET'S CONNECT
+<h2 align="center">🚀 MY PROJECTS</h2>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/aneez-a-0b5b74275/](https://www.linkedin.com/in/aneez-a-0b5b74275/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-8B6BB1?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-8B6BB1?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:aneez5564\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-9B72CF?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-9B72CF?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Aneez-Fathima](https://github.com/Aneez-Fathima)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-7553A6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-7553A6?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<h3>01. Digital Suggestion Box</h3>
+
+A web-based application designed to collect and manage student feedback digitally.
+
+- Anonymous feedback submission.
+- Admin login functionality.
+- Feedback categorization.
+- Feedback status tracking.
+
+**Technologies:** Java | Spring Boot | MySQL | HTML | CSS
+
+<h3>02. Lab Attendance Management System</h3>
+
+A project focused on simplifying laboratory attendance recording and maintaining student attendance records.
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=12,20,24\&height=100\&section=footer)" />
-\</p>
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
-\<p align="center">
-&#x20; \<b>💜 Turning curiosity into code and ideas into impact.\</b>
-&#x20; \<br/>
-&#x20; \<i>Thanks for visiting my profile. Let's build something meaningful!\</i>
-\</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Aneez-Fathima&show_icons=true&theme=rose_pine&hide_border=true"/>
+
+<br><br>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aneez-Fathima&layout=compact&theme=rose_pine&hide_border=true"/>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=Aneez-Fathima&theme=rose_pine&hide_border=true"/>
+
+</div>
+
+---
+
+<h2 align="center">🌱 CURRENTLY LEARNING</h2>
+
+<div align="center">
+
+Java | Spring Boot | SQL | DBMS | Data Structures and Algorithms | Backend Development
+
+</div>
+
+---
+
+<h2 align="center">💌 LET'S CONNECT</h2>
+
+<div align="center">
+
+<a href="mailto:aneez5564@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-B76E85?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/aneez-a-0b5b74275/">
+<img src="https://img.shields.io/badge/LINKEDIN-8F526A?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Aneez-Fathima">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+📧 **Email:** aneez5564@gmail.com
+
+💼 **LinkedIn:** Aneez Fathima
+
+<br>
+
+<i>"Dream. Learn. Build. Repeat." 🌷</i>
+
+<h3>Thank you for visiting my profile! ❤️</h3>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24151D,40:713B50,100:C08098&height=120&section=footer" width="100%"/>
+

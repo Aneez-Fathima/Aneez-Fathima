@@ -25,32 +25,25 @@ My journey in technology is driven by curiosity, continuous learning, and the de
 
 ## 💻 TECHNICAL ARSENAL
 
-### Programming Languages
+PROGRAMMING
+Java
+Python
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python](https://skillicons.dev/icons?i=java,python)" />
-\</p>
+WEB DEVELOPMENT
+HTML5
+CSS3
+JavaScript
 
-### Frontend Development
+BACKEND & DATABASE
+Spring Boot
+MySQL
+JDBC
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
-\</p>
-
-### Backend & Database
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,mysql](https://skillicons.dev/icons?i=spring,mysql)" />
-\</p>
-
-### Tools & Platforms
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=flat\&logo=powerbi\&logoColor=black)" />
-\</p>
-
----
+TOOLS
+Git
+GitHub
+VS Code
+Power BI
 
 ## 🚀 FEATURED PROJECTS
 

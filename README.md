@@ -25,21 +25,16 @@ My journey in technology is driven by curiosity, continuous learning, and the de
 
 ## 💻 TECHNICAL ARSENAL
 
-PROGRAMMING
+PROGRAMMING:
 Java
 Python
 
-WEB DEVELOPMENT
+WEB DEVELOPMENT:
 HTML5
 CSS3
 JavaScript
 
-BACKEND & DATABASE
-Spring Boot
-MySQL
-JDBC
-
-TOOLS
+TOOLS:
 Git
 GitHub
 VS Code
